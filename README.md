@@ -2,6 +2,8 @@
 
 **Six apps, a window manager, and a software renderer in 8,455 bytes of WebAssembly.** Zero imports. Zero frameworks.
 
+[**Open Windowz in your browser →**](https://windowz.kristoferlund.se/)
+
 I saw [Chris Tate’s ocean simulation](https://x.com/ctatedev/status/2133621060654309435) and wondered what else an AI coding agent could build by writing executable bytes directly. Could it make something you could actually click, drag, resize, and play with? About half an hour of active work later, I had Windowz. The **z** is for [zerolang](https://github.com/vercel-labs/zerolang).
 
 https://github.com/user-attachments/assets/afb89b8d-dc98-4972-a566-5ce36640ad59
